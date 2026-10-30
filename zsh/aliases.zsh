@@ -1,6 +1,7 @@
 # Daily Commands
 alias vim="nvim"
 alias ll="ls -lah"
+alias lt="tree"
 alias rm="rm -vi"
 
 # Python Dev
