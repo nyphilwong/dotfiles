@@ -15,7 +15,7 @@
 # declare what it is — a machine's role is simply which of these paths exist.
 
 # --- 1. shared personal base --------------------------------------------------
-for _f in aliases paths; do
+for _f in aliases functions paths; do
   [ -f "$HOME/.config/zsh/$_f.zsh" ] && source "$HOME/.config/zsh/$_f.zsh"
 done
 unset _f
