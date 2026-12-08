@@ -26,3 +26,4 @@ alias tk="tmux kill-session -t"
 editor() {
   ~/.config/ghostty/scripts/editor "$PWD" "$1"
 }
+
